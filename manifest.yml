@@ -1,7 +1,6 @@
 ---
 name: FastQC
-category: Interactive Apps
-subcategory: Bioinformatics
+category: Bioinformatics
 role: batch_connect
 description: |
   This app will launch [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) GUI
